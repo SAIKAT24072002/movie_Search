@@ -27,7 +27,7 @@ const Navbar = () => {
             <Link to="/" className="flex items-center gap-2 group">
               <Film className="w-8 h-8 text-primary group-hover:scale-110 transition-transform" />
               <span className="text-2xl font-bold tracking-tighter text-primary">
-                CINEMANIA
+                Saikat Movie Store
               </span>
             </Link>
             
